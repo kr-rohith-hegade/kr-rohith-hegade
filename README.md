@@ -1,3 +1,5 @@
+<img src="https://github.com/kr-rohith-hegade/kr-rohith-hegade/blob/main/banner.jpeg" width="100%">
+
 # Hi, I'm K R Rohith Hegade 👋
 
 ## 🚀 Aspiring Data Analyst
